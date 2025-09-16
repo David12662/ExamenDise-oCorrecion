@@ -1,0 +1,41 @@
+body{
+    background-color: aqua;
+}
+
+.container{
+    background-color: black;
+    margin-left: 5%;
+    margin-right: 5%;
+    width: 90vw;
+    height: 99vh;
+    display: flex;
+    justify-content: center;
+    
+}
+
+.boloncho{
+    border-radius: 50%;
+    background-color: gray;
+    height: 50px;
+    width: 50px;
+    animation: movimientobola 4s linear infinite;
+}
+
+@keyframes movimientobola{
+    0%{
+        transform: translate(0px,0px);
+
+    }25%{
+        transform: translate(800px,300px);
+
+    }50%{
+        transform: translate(-800px,600px);
+
+    }75%{
+        transform: translate(800px,900px);
+        opacity: 0;
+    }
+    100%{
+        opacity: 0;
+    }
+}

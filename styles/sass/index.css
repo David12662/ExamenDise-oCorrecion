@@ -1,0 +1,166 @@
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.lavereda {
+  background-image: url(../../images/IES-LA-VEREDA-scaled.jpg);
+  background-repeat: no-repeat;
+  background-size: 100%;
+  background-position: center;
+  width: 80%;
+  height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.lavereda header {
+  display: flex;
+  justify-content: center;
+  color: white;
+  align-items: center;
+  gap: 10%;
+  width: 80%;
+  cursor: help;
+}
+.lavereda h1 {
+  margin-top: 3%;
+}
+.lavereda button {
+  margin-top: 5%;
+  border: 5px solid gray;
+  background-color: rgba(128, 128, 128, 0.301);
+  height: 40px;
+}
+.lavereda button:focus {
+  border: 5px solid transparent;
+  -o-border-image: linear-gradient(45deg, red, blue);
+     border-image: linear-gradient(45deg, red, blue);
+  border-image-slice: 1;
+}
+
+.cards {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 100%;
+  gap: 20px;
+  margin-top: -7%;
+  align-items: center;
+  justify-items: center;
+  text-align: center;
+}
+
+.cards .card-4 .logo, .cards .card-3 .logo, .cards .card-2 .logo, .cards .card-1 .logo {
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  background-size: 100%;
+}
+
+.cards .card-1 {
+  border: 2px solid black;
+  height: 400px;
+  width: 300px;
+  background-color: white;
+  box-shadow: #750000 5px 5px 5px;
+}
+.cards .card-1 .section-1 {
+  color: rgb(114, 149, 167);
+}
+.cards .card-1 .section-2 {
+  color: rgb(154, 150, 224);
+}
+.cards .card-1 .section-3 {
+  color: rgb(154, 200, 131);
+}
+.cards .card-1 .section-4 {
+  color: rgb(255, 255, 234);
+}
+.cards .card-1 .logo {
+  background-image: url(../../images/school.png);
+}
+.cards .card-1:hover {
+  box-shadow: red 5px 5px 5px;
+  border: 2px solid red;
+}
+.cards .card-2 {
+  border: 2px solid black;
+  height: 400px;
+  width: 300px;
+  background-color: white;
+  box-shadow: #006600 5px 5px 5px;
+}
+.cards .card-2 .section-1 {
+  color: rgb(175, 185, 185);
+}
+.cards .card-2 .section-2 {
+  color: rgb(124, 255, 208);
+}
+.cards .card-2 .section-3 {
+  color: rgb(255, 255, 200);
+}
+.cards .card-2 .section-4 {
+  color: rgb(140, 255, 255);
+}
+.cards .card-2 .logo {
+  background-image: url(../../images/Accessible.png);
+}
+.cards .card-2:hover {
+  box-shadow: green 5px 5px 5px;
+  border: 2px solid green;
+}
+.cards .card-3 {
+  border: 2px solid black;
+  height: 400px;
+  width: 300px;
+  background-color: white;
+  box-shadow: #f29d00 5px 5px 5px;
+}
+.cards .card-3 .section-1 {
+  color: rgb(118, 192, 125);
+}
+.cards .card-3 .section-2 {
+  color: rgb(255, 136, 222);
+}
+.cards .card-3 .section-3 {
+  color: rgb(255, 255, 255);
+}
+.cards .card-3 .section-4 {
+  color: rgb(255, 255, 206);
+}
+.cards .card-3 .logo {
+  background-image: url(../../images/History.png);
+}
+.cards .card-3:hover {
+  box-shadow: orange 5px 5px 5px;
+  border: 2px solid orange;
+}
+.cards .card-4 {
+  border: 2px solid black;
+  height: 400px;
+  width: 300px;
+  background-color: white;
+  box-shadow: #0000f5 5px 5px 5px;
+}
+.cards .card-4 .section-1 {
+  color: rgb(120, 170, 199);
+}
+.cards .card-4 .section-2 {
+  color: rgb(255, 170, 255);
+}
+.cards .card-4 .section-3 {
+  color: rgb(163, 227, 255);
+}
+.cards .card-4 .section-4 {
+  color: rgb(255, 138, 178);
+}
+.cards .card-4 .logo {
+  background-image: url("../../images/Maths.png");
+}
+.cards .card-4:hover {
+  box-shadow: blue 5px 5px 5px;
+  border: 2px solid blue;
+}/*# sourceMappingURL=index.css.map */
